@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joyeux Anniversaire Dina ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,400;1,700&display=swap" rel="stylesheet">
+    <!-- Bibliothèque pour les confettis de fête -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <!-- ÉCRAN D'OUVERTURE (Effet Surprise) -->
+    <div id="intro-screen">
+        <div class="intro-content">
+            <h1 class="glow">C'est ton jour, Dina...</h1>
+            <p>J'ai préparé quelque chose pour toi.</p>
+            <button id="start-btn">Ouvrir ma surprise ❤️</button>
+        </div>
+    </div>
+
+    <!-- CONTENU DU SITE (Caché au début) -->
+    <div id="main-site" class="hidden">
+        <div class="bg-image"></div>
+        <div class="overlay"></div>
+
+        <main class="container">
+            <header>
+                <h1 class="main-title">Dina, 19 ans de perfection</h1>
+            </header>
+
+            <!-- Galerie Photos -->
+            <section class="gallery-section">
+                <div class="photo-grid">
+                    <img src="photo1.jpeg" class="reveal" alt="Dina">
+                    <img src="photo2.jpeg" class="reveal" alt="Dina">
+                    <img src="photo3.jpeg" class="reveal" alt="Dina">
+                    <img src="photo4.jpeg" class="reveal" alt="Dina">
+                </div>
+            <section class="content-box">
+                <h2 class="section-title">Quelques souvenirs... 🎬</h2>
+                <div class="video-wrapper">
+                    <video id="myVideo" controls playsinline preload="metadata">
+                        <source src="video-surprise.mov" type="video/quicktime">
+                        <source src="video-surprise.mov" type="video/mp4">
+                        Ton navigateur ne supporte pas la lecture directe.
+                    </video>
+    </div>
+    
+    <!-- BOUTON DE TÉLÉCHARGEMENT -->
+    <div style="margin-top: 20px;">
+        <p style="font-size: 0.9rem; margin-bottom: 10px;">Si la vidéo ne s'affiche pas, télécharge-la ici :</p>
+        <a href="video-surprise.mov" download="Surprise-Dina.mov" class="download-btn">
+            Télécharger ma surprise ❤️
+        </a>
+    </div>
+</section>
+
+            <!-- Musique -->
+            <section class="music-section">
+                <div class="glass-card mini">
+                    <p>Ma chanson préférée en fond... 🎵</p>
+                    <audio id="bgMusic" loop>
+                        <source src="chanson-pour-elle.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </section>
+
+            <!-- LE MESSAGE FINAL (Tout en bas) -->
+            <section id="final-message" class="love-letter-section">
+                <div class="glass-card big">
+                    <h2 class="letter-title">Mon Amour,</h2>
+                    <!-- Le texte ultra romantique s'écrira ici tout seul -->
+                    <div id="typewriter" class="final-text"></div>
+                    <p class="signature">- Mattias</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
